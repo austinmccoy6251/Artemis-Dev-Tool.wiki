@@ -37,7 +37,8 @@ Artemis currently supports the following features: Input, Text Area, Dropdown, C
 Building Artemis apps is a *two-step process*. First, you design your GUI in the Artemis Visual Designer. Next, you integrate your GUI into your codebase by using our code module specific to your language. 
 
 ## Step 1: Building your GUI in Artemis Visual Designer
-Instructions, tips, and tricks on building your GUI in Artemis Visual Designer can be found here: [Artemis Visual Designer Guide](#VisualEditorDocs.md)
+Instructions, tips, and tricks on building your GUI in Artemis Visual Designer can be found below:
+* [Artemis Visual Designer Guide](#VisualEditorDocs.md)
 
 ## Step 2: Integrating Artemis GUI Into Your Codebase
 Instructions, tips, and tricks on integrating Artemis GUI into your codebase can be found below:
