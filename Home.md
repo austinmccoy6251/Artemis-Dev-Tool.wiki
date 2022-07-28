@@ -38,11 +38,11 @@ Building Artemis apps is a *two-step process*. First, you design your GUI in the
 
 ## Step 1: Building your GUI in Artemis Visual Designer
 Instructions, tips, and tricks on building your GUI in Artemis Visual Designer can be found below:
-* [Artemis Visual Designer Guide](#VisualEditorDocs.md)
+* [Artemis Visual Designer Guide](VisualEditorDocs.md)
 
 ## Step 2: Integrating Artemis GUI Into Your Codebase
 Instructions, tips, and tricks on integrating Artemis GUI into your codebase can be found below:
-* [Python Guide](#PythonDocs.md)
+* [Python Guide](PythonDocs.md)
 
 <br>
 
